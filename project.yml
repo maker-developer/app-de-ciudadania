@@ -19,7 +19,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.robertomejias.ciudadania
         PRODUCT_NAME: Ciudadania
-        INFOPLIST_KEY_CFBundleDisplayName: "Ciudadanía"
+        INFOPLIST_KEY_CFBundleDisplayName: "Juramento"
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES

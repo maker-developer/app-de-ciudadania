@@ -53,7 +53,7 @@ struct SettingsView: View {
                 }
 
                 Section {
-                    LabeledContent("Versión", value: Bundle.main.appVersion)
+                    LabeledContent("Juramento", value: Bundle.main.appVersion)
                 } footer: {
                     Text("Esta app no está afiliada a USCIS ni al gobierno de los Estados Unidos.")
                 }
